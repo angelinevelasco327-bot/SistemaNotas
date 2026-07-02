@@ -1,3 +1,3 @@
-print("Sistema de Notas") 
-print("Bienvenido al Sistema") 
-print("Módulo de Login") 
+print("Sistema de Notas")
+print("Bienvenido al Sistema")
+print("Sistema con Login y Reportes")
